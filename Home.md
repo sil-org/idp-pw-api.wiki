@@ -8,5 +8,5 @@ The web app relies on various plug-able components/modules.  These are ...
 * A personnel store module
 * A phone verification module 
 
-These modules need to implement the interfaces found in [this github repo](https://github.com/silinternational/idp-pw-api-common).
+These modules can be customized on a per-instance basis but need to implement the interfaces found in [this github repo](https://github.com/silinternational/idp-pw-api-common).
 
