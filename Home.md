@@ -10,3 +10,44 @@ The web app relies on various plug-able components/modules.  These are ...
 
 These modules can be customized on a per-instance basis but need to implement the interfaces found in [this github repo](https://github.com/silinternational/idp-pw-api-common).
 
+# Authentication module
+Consider the concrete example of a SAML authentication module.  It would need to look something like this ...
+`
+<?php
+namespace Sil\IdpPw\Auth;
+
+use Sil\IdpPw\Common\Auth\AuthnInterface;
+use Sil\IdpPw\Common\Auth\InvalidLoginException;
+use Sil\IdpPw\Common\Auth\RedirectException;
+use Sil\IdpPw\Common\Auth\User as AuthUser;
+use yii\base\Component;
+use yii\web\Request;
+[other use statements]
+
+class Saml extends Component implements AuthnInterface
+{
+
+
+    /**
+     * @param string $returnTo Where to have IdP send user after login
+     * @param \yii\web\Request|null $request
+     * @return \Sil\IdpPw\Common\Auth\User
+     * @throws \Sil\IdpPw\Common\Auth\InvalidLoginException
+     * @throws RedirectException
+     */
+    public function login($returnTo, Request $request = null)
+    {
+...
+    }
+
+    /**
+     * @param string $returnTo Where to have IdP send user after logout
+     * @param null|\Sil\IdpPw\Common\Auth\User $user
+     * @return void
+     * @throws RedirectException
+     */
+    public function logout($returnTo, AuthUser $user = null)
+    {
+...
+    }
+`
