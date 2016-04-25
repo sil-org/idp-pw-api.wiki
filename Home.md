@@ -12,6 +12,7 @@ These modules can be customized on a per-instance basis but need to implement th
 
 # Authentication module
 Consider the concrete example of a SAML authentication module.  It would need to look something like this ...
+
 `
 <?php
 namespace Sil\IdpPw\Auth;
