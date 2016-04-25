@@ -8,9 +8,9 @@ The web app relies on various plug-able components/modules.  These are ...
 * A personnel store module
 * A phone verification module 
 
-These modules can be customized on a per-instance basis but **must** implement the interfaces found in [this github repo](https://github.com/silinternational/idp-pw-api-common).
+These modules can be customized on a per-instance basis but **must** implement the interfaces found in [the idp-pw-api-common github repo](https://github.com/silinternational/idp-pw-api-common).
 
-# Authentication module
+# Module example
 Consider the concrete example of a SAML authentication module.  It would need to look something like this ...
 
 
