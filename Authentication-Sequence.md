@@ -13,11 +13,11 @@ participant API
 participant SAML
 
 UI -> UI: Click Login
-UI -> API: Redirect to GET /auth/login\n?client_id=example123
-API -> UI: Redirect to SAML\nwith SAMLRequest
+UI -> API: Redirect to GET /auth/login?client_id=example123
+API -> UI: Redirect to SAML with SAMLRequest
 UI -> SAML: 
 SAML -> SAML: User login
-SAML -> UI: Redirect to API\nwith SAMLResponse
+SAML -> UI: Redirect to API with SAMLResponse
 UI -> API: POST /auth/login?SAMLResponse=...
 API -> API: Generate access_token
 API -> UI: Redirect to UI with ?access_token=another123
