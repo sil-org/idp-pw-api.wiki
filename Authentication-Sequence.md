@@ -2,4 +2,4 @@ This application uses an OAuth2-like implicate grant style of authentication. Th
 
 Below is a web sequence diagram to help illustrate this:
 
- 
+[[images/authentication-sequence.png]]
